@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "sentiment_analysis"
+version = "0.1.0"
+description = "A simple sentiment analysis tool using Hugging Face Transformers"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+transformers = "^4.44.0"
+torch = "^2.4.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
