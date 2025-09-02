@@ -11,5 +11,14 @@ def analyze_sentiment(text):
 
 # Test it out
 if __name__ == "__main__":
-    user_input = input("Enter text to analyze: ")
-    print(analyze_sentiment(user_input))
+    # update below code to take in user_input in a loop till user presses ctrl c
+    try:
+        while True:
+            try:
+                user_input = input("Enter text to analyze: ")
+            except KeyboardInterrupt:
+                print("\nExiting...")
+                break
+            print(analyze_sentiment(user_input))
+    except KeyboardInterrupt:
+        print("\nExiting...")
